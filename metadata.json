@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Smart Link Shortener & Launcher",
+  "description": "A powerful URL shortener and launcher that generates QR codes, short links, and uses Gemini to automatically organize your shortcuts.",
+  "requestFramePermissions": []
+}
